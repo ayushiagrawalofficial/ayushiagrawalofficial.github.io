@@ -1,78 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Ayushi Agrawal</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayushi Agrawal | Data Engineer</title>
+
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
 
-    <header class="header">
-        <a href="#" class="logo"></a>
+<header>
+  <h1>Ayushi Agrawal</h1>
+  <nav>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-        <nav class="navbar">
-            <a href="#" style="--i:1;" class="active">Home</a>
-            <a href="#about" style="--i:2;">About</a>
-            <a href="#experience" style="--i:3;">Experience</a>
-            <!-- <a href="#skills" style="--i:4;">Skills</a> -->
-        </nav>
-    </header>
-    
-    <section class="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Ayushi Agrawal</h1>
-            <h3>And I'm a <span class="multiple-text"></span></h3>
-            <div class="social-media">
-                <a href="https://github.com/ayushiagrawalofficial" style="--i:5;"><i class='bx bxl-github'></i></a>
-                <a href="https://www.linkedin.com/in/ayushi-agrawal-a630681b7/" style="--i:6;"><i class='bx bxl-linkedin'></i></a>
-            </div>
-        </div>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Data Engineer</h2>
+    <p>
+      Data Engineer with 3+ years of experience building and optimizing scalable ETL pipelines using
+      <strong>Snowflake, DBT, Python, and GCS</strong>. Specialized in data migration, automation, and
+      performance optimization for enterprise clients.
+    </p>
 
-        <div class="home-img">
-            <img src="assets/img/mypic.png" >
-        </div>
-    </section>
+    <div class="hero-actions">
+      <a href="assets/resume/Ayushi Agrawal Resume  .pdf" class="btn primary">Download Resume</a>
+      <a href="#contact" class="btn secondary">Contact</a>
+    </div>
 
+    <div class="social">
+      <a href="https://github.com/ayushiagrawalofficial"><i class="bx bxl-github"></i></a>
+      <a href="https://www.linkedin.com/in/ayushi-agrawal-a630681b7/"><i class="bx bxl-linkedin"></i></a>
+    </div>
+  </div>
 
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="assets/img/images.png">
-        </div>
+  <div class="hero-image">
+    <img src="assets/img/mypic.png" alt="Ayushi Agrawal">
+  </div>
+</section>
 
-        <div class="about-text">
-            <h2>About <span>Me</span></h2>
-            <h4>Developer</h4>
-            <p>Proficient in PYTHON and MySQL.<br>
-             Passionate about implementing and launching new projects. </p>
-        </div>
-    </section>
-    
-    <section class="experience" id="experience">
-        <h2 class="heading">Experience</h2>
-        <div class="container">
-            <ul>
-                <li>
-                    <h3 class="title">Innova Solution</h3>
-                    <p>Data Engineer</p>
-                    <span class="circle"></span>
-                    <span class="date">June 2022</span>
-                </li>
-                <li>
-                    <h3 class="title">ACS Solution</h3>
-                    <p>Trainee</p>
-                    <span class="circle"></span>
-                    <span class="date">Jan 2022</span>
-                </li>
-            </ul>
-        </div>
-    </section>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <h2 class="section-title">Experience</h2>
 
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-    <script src="assets/js/script.js"></script>
+  <div class="experience-item">
+    <h3>Software Engineer – Innova Solutions</h3>
+    <span>Mar 2025 – Present</span>
+    <ul>
+      <li>Optimized Snowflake & DBT ETL pipelines, improving query performance by 30–40%.</li>
+      <li>Implemented zero-downtime enhancements while ensuring data accuracy.</li>
+      <li>Reduced compute costs using Snowflake Query Profiler.</li>
+    </ul>
+  </div>
+
+  <div class="experience-item">
+    <h3>Associate Software Engineer – Innova Solutions</h3>
+    <span>Dec 2023 – Feb 2025</span>
+    <ul>
+      <li>Built end-to-end pipelines from SFTP → GCS → Snowflake.</li>
+      <li>Automated manual file ingestion using Python.</li>
+      <li>Implemented DBT tests for schema and data validation.</li>
+    </ul>
+  </div>
+
+  <div class="experience-item">
+    <h3>Junior Software Engineer – Innova Solutions</h3>
+    <span>Dec 2022 – Nov 2023</span>
+    <ul>
+      <li>Migrated enterprise data from MSSQL to Snowflake.</li>
+      <li>Developed DBT models and reusable macros.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About</h2>
+
+  <div class="about-layout">
+    <img src="assets/img/images.png" alt="Data Engineering Illustration">
+    <p>
+      I am a Data Engineer focused on building production-grade data pipelines and analytics-ready systems.
+      I enjoy solving performance bottlenecks, ensuring data reliability, and working closely with stakeholders
+      to deliver scalable data solutions.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: <a href="mailto:ayushi.agrawal1216@gmail.com">ayushi.agrawal1216@gmail.com</a></p>
+  <p>Location: Noida, Uttar Pradesh, India</p>
+</section>
+
+<footer>
+  © 2025 Ayushi Agrawal · Open to Data Engineer / Analytics Engineer opportunities
+</footer>
+
+<script src="assets/js/script.js"></script>
 </body>
 </html>
